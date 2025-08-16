@@ -223,6 +223,9 @@ export default function PrincessGame() {
               <li>Arrow Left → Move Left</li>
               <li>Arrow Up → Jump</li>
               <li>Space → Attack</li>
+              <li>Move, Kill the enemy and enter the door to your knight!!
+                Hwaiting!!!
+              </li>
             </ul>
           </div>
 

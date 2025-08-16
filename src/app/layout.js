@@ -1,7 +1,7 @@
 import "./globals.scss";
 
 export const metadata = {
-  title: "Princess Birthday Quest",
+  title: "Princess Quest",
   description: "A cute birthday adventure game 🎀",
 };
 
