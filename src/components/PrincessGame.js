@@ -244,6 +244,11 @@ export default function PrincessGame() {
                   style={{ position: "absolute", top: 0, left: 0, zIndex: 0 }}
                 />
                 <h2 style={{ position: "relative", zIndex: 1 }}>
+                    Haha 🥔 Potato! There is no Knight <br>
+                    </br>
+                    It's just you, me and this damn world 🌏️ against us! <br></br>
+                    But... 
+                    <a href="https://www.youtube.com/watch?v=LjhCEhWiKXk&list=RDLjhCEhWiKXk&start_radio=1&ab_channel=BrunoMars"> Learn More</a> <br></br>
                   ✨ Happy Birthday Runchi 👸💖 ✨ <br />
                   You're the strongest girl!!!!
                 </h2>
