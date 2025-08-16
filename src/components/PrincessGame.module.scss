@@ -1,0 +1,207 @@
+.wrapper {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to bottom right, #ffc0cb, #ff69b4);
+    max-height: 100vh;
+
+    h1 {
+        font-family: "Pacifico", cursive;
+        color: white;
+        margin-bottom: 20px;
+    }
+
+    canvas {
+        border: 4px solid #ff1493;
+        border-radius: 20px;
+        background: #ffe6f0;
+        max-width: 100%;
+    }
+}
+
+.playBtn {
+    padding: 15px 30px;
+    font-size: 1.5rem;
+    background: #ff69b4;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s;
+    &:hover {
+        transform: scale(1.05);
+    }
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    overflow: hidden;
+}
+
+.popup {
+    position: relative;
+    z-index: 10100;
+    background: #ffe6f0;
+    padding: 40px 50px;
+    border-radius: 20px;
+    border: 4px solid #ff1493;
+    text-align: center;
+    max-width: 90%;
+    max-height: 90%;
+    //   overflow-y: scroll;
+    overflow: hidden;
+
+    h2 {
+        font-size: 2.5rem;
+        color: #ff1493;
+        font-family: "Pacifico", cursive;
+        margin-bottom: 20px;
+        word-wrap: break-word;
+    }
+
+    button {
+        padding: 12px 25px;
+        background: #ff69b4;
+        // border: none;
+        border-radius: 12px;
+        color: white;
+        font-size: 1.3rem;
+        cursor: pointer;
+        transition: transform 0.2s;
+        &:hover {
+            transform: scale(1.05);
+        }
+    }
+}
+
+.instructions {
+    // border: 2px red solid;
+    position: absolute;
+    left: 18%;
+    margin-top: 0px;
+    background: linear-gradient(to right, #ffe6f0, #ffd1e3);
+    border: 2px solid #f8c1e1;
+    border-radius: 12px;
+    padding: 15px 20px;
+    width: 800px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    color: #333;
+    h3 {
+        margin: 0 0 3px 0;
+        font-size: 15px;
+        text-align: center;
+        color: #d63384;
+    }
+    ul {
+        margin: 0;
+        padding-left: 20px;
+        li {
+            margin-bottom: 6px;
+            font-size: 16px;
+        }
+    }
+}
+// .wrapper {
+//   display: flex;
+//   flex-direction: column;
+//   align-items: center;
+//   font-family: "Arial", sans-serif;
+//   color: #333;
+//   margin-top: 20px;
+// }
+
+// canvas {
+//   border: 3px solid #f8c1e1;
+//   border-radius: 12px;
+//   background-color: #fff;
+//   box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+// }
+// .playBtn {
+//   background: linear-gradient(45deg, #ff9ec1, #f06ba1);
+//   border: none;
+//   border-radius: 12px;
+//   padding: 12px 30px;
+//   color: white;
+//   font-size: 18px;
+//   cursor: pointer;
+//   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+//   transition: 0.3s;
+//   &:hover {
+//     transform: scale(1.05);
+//     box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+//   }
+// }
+
+// .instructions {
+//   margin-top: 15px;
+//   background: linear-gradient(to right, #ffe6f0, #ffd1e3);
+//   border: 2px solid #f8c1e1;
+//   border-radius: 12px;
+//   padding: 15px 20px;
+//   width: 800px;
+//   box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+//   color: #333;
+//   h3 {
+//     margin: 0 0 8px 0;
+//     font-size: 20px;
+//     text-align: center;
+//     color: #d63384;
+//   }
+//   ul {
+//     margin: 0;
+//     padding-left: 20px;
+//     li {
+//       margin-bottom: 6px;
+//       font-size: 16px;
+//     }
+//   }
+// }
+
+// .overlay {
+//   position: absolute;
+//   top: 0;
+//   left: 0;
+//   width: 100%;
+//   height: 100%;
+//   background: rgba(0,0,0,0.5);
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   z-index: 10;
+// }
+
+// .popup {
+//   background: white;
+//   padding: 30px 40px;
+//   border-radius: 16px;
+//   text-align: center;
+//   box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+//   h2 {
+//     margin-bottom: 20px;
+//     font-size: 24px;
+//     color: #d63384;
+//   }
+//   button {
+//     background: linear-gradient(45deg, #ff9ec1, #f06ba1);
+//     border: none;
+//     border-radius: 12px;
+//     padding: 12px 25px;
+//     color: white;
+//     font-size: 18px;
+//     cursor: pointer;
+//     box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+//     transition: 0.3s;
+//     &:hover {
+//       transform: scale(1.05);
+//       box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+//     }
+//   }
+// }
